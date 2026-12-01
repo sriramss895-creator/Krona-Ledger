@@ -1,0 +1,6 @@
+{
+  "name": "Krona Ledger",
+  "description": "Mobile-first expense tracker powered by local IndexedDB storage, JSON schema processing, and interactive TypeScript, JavaScript, and Dart state architecture guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
